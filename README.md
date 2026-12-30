@@ -2,7 +2,7 @@
 
 **Prince Mali** · Mathematics & Advanced Statistics · PR-1
 
-[Watch my project explanation](PASTE_VIDEO_LINK_HERE)
+
 
 I started with a simple question. How often did students pass the maths exam if they studied more than 10 hours a week?
 
